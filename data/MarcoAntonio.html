@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marco Antonio Clemente Cruz</title>
+  <link rel="stylesheet" href="../css/Style.css">
+</head>
+<body>
+  <!-- Skip links -->
+  <nav class="skip-links" aria-label="Enlaces de salto">
+    <a href="#main-content">Saltar al contenido principal</a>
+    <a href="#footer">Saltar al pie de página</a>
+  </nav>
+
+  <!-- Navbar fija -->
+  <header class="navbar" role="banner">
+    <h1>Marco Antonio Clemente Cruz</h1>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="#estudios">Estudios</a></li>
+        <li><a href="#aficiones">Aficiones</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Presentación -->
+    <section aria-labelledby="presentacion" class="card">
+      <h2 id="presentacion">Presentación</h2>
+      <img class="perfil"
+           src="https://campusvirtual.unex.es/zonauex/avuex/pluginfile.php/2134897/user/icon/moove/f1?rev=55696007"
+           width="150" height="125"
+           alt="Foto de Marco Antonio Clemente Cruz">
+      <p>Soy estudiante en la Escuela Politécnica</p>
+	  <img alt="Universidad de Extremadura" width="50" height="70" src="https://imgs.search.brave.com/_bX8mQPdo-j2lB0awXNhmqwkN2giz8NalYuC9pqA_RE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy9m/L2YxL0xvZ290aXBv/X29maWNpYWxfZGVf/bGFfVUV4LmpwZw">
+    </section>
+
+    <!-- Estudios -->
+    <section id="estudios" class="card">
+      <h2>Estudios</h2>
+      <p>Estudio Ingeniería Informática en la 
+        <a href="https://www.unex.es/" target="_blank" rel="noopener">Universidad de Extremadura</a>
+      </p>
+    </section>
+
+    <!-- Aficiones -->
+    <section id="aficiones" class="card">
+      <h2>Aficiones</h2>
+      <ul>
+        <li>Videojuegos</li>
+        <li>Leer</li>
+        <li>Películas y series</li>
+      </ul>
+    </section>
+
+    <!-- Horarios -->
+    <section id="horarios" class="card">
+      <h2>Horarios</h2>
+      <table>
+        <caption>Horario semanal de clases</caption>
+        <thead>
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">Lunes</th>
+            <th scope="col">Martes</th>
+            <th scope="col">Miércoles</th>
+            <th scope="col">Jueves</th>
+            <th scope="col">Viernes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">8:30</th>
+            <td>--</td>
+            <td><abbr title="Ingeniería de Software">IS</abbr></td>
+            <td>--</td>
+            <td><abbr title="Ingeniería de Software">IS</abbr></td>
+            <td>--</td>
+          </tr>
+          <tr>
+            <th scope="row">10:00</th>
+            <td><abbr title="Redes de Ordenadores">RO</abbr></td>
+            <td><abbr title="Redes de Ordenadores">RO</abbr></td>
+            <td><abbr title="Diseño e Interacción en Sistemas de Información">DISI</abbr></td>
+            <td><abbr title="Diseño e Interacción en Sistemas de Información">DISI</abbr></td>
+            <td><abbr title="Redes de Ordenadores">RO</abbr></td>
+          </tr>
+          <tr>
+            <th scope="row">11:30</th>
+            <td>--</td>
+            <td>--</td>
+            <td><abbr title="Análisis y Diseño de Algoritmos">ADA</abbr></td>
+            <td><abbr title="Ingeniería de Software">IS</abbr></td>
+            <td>--</td>
+          </tr>
+          <tr>
+            <th scope="row">13:00</th>
+            <td>--</td>
+            <td>--</td>
+            <td>--</td>
+            <td><abbr title="Diseño e Interacción en Sistemas de Información">DISI</abbr></td>
+            <td>--</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="card">
+      <h2>
+        <img alt="Universidad de Extremadura" width="50" height="50" 
+             src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Escuela_Polit%C3%A9cnica.jpeg">
+        Contacto
+      </h2>
+      <form aria-label="Formulario de contacto">
+        <fieldset>
+          <legend>Datos requeridos</legend>
+          <div>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Nombre Apellidos" required>
+          </div>
+          <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="xxxx@alumnos.unex.es" 
+                   pattern="[a-z0-9._%+-]+@alumnos.unex.es" required aria-describedby="email-format">
+            <span id="email-format">(Formato correcto: name@alumnos.unex.es)</span>
+          </div>
+          <div>
+            <label for="web">Sitio Web:</label>
+            <input type="url" id="web" name="web" placeholder="https://unex.es" aria-describedby="web-format">
+            <span id="web-format">(Formato correcto: http://unex.es)</span>
+          </div>
+          <div>
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea>
+          </div>
+          <div>
+            <button type="submit">Enviar mensaje</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" role="contentinfo">
+    <address>
+      Autor: Marco Antonio Clemente Cruz —<a href="mailto:mclementqe@alumnos.unex.es">mclementqe@alumnos.unex.es</a>
+    </address>
+    <nav aria-label="Navegación secundaria">
+      <a href="../index.html" class="btn-back" role="button">Atrás</a>
+      <a href="https://www.google.com/?hl=es" target="_blank" rel="noopener" aria-label="Ir a Google">
+        <img width="25" height="25" src="https://img.icons8.com/?size=512&id=17949&format=png" alt="">
+      </a>
+    </nav>
+  </footer>
+</body>
+</html>

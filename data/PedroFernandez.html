@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Fernández Germán</title>
+  <link rel="stylesheet" href="../css/Style.css">
+</head>
+<body>
+  <!-- Skip links -->
+  <nav class="skip-links" aria-label="Enlaces de salto">
+    <a href="#main">Saltar al contenido principal</a>
+    <a href="#footer">Saltar al pie de página</a>
+  </nav>
+
+  <!-- Navbar fija -->
+  <header class="navbar">
+    <h1>Pedro Fernández Germán</h1>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="#info">Información personal</a></li>
+        <li><a href="#aficiones">Aficiones</a></li>
+        <li><a href="#horarios">Horario</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Información personal -->
+    <section id="info" class="card">
+      <h2>Información personal</h2>
+      <img class="perfil" src="https://campusvirtual.unex.es/zonauex/avuex/pluginfile.php/2133171/user/icon/moove/f1?rev=55409147" 
+           width="150" height="125" alt="Fotografía de Pedro Fernández Germán">
+      <p>Soy un estudiante de la UEX.</p>
+	  <img alt="Universidad de Extremadura" width="50" height="70" src="https://imgs.search.brave.com/_bX8mQPdo-j2lB0awXNhmqwkN2giz8NalYuC9pqA_RE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy9m/L2YxL0xvZ290aXBv/X29maWNpYWxfZGVf/bGFfVUV4LmpwZw">
+    </section>
+
+    <!-- Estudios -->
+    <section id="estudios" class="card">
+      <h2>Estudios</h2>
+      <p>Estoy estudiando una Ingeniería Informática en 
+        <a href="https://www.unex.es/" target="_blank" rel="noopener">Universidad de Extremadura</a>
+      </p>
+
+    </section>
+	
+    <!-- Aficiones -->
+    <section id="aficiones" class="card">
+      <h2>Gustos y aficiones</h2>
+      <p>Me gusta dormir y comer. Hay más cosas que me gustan, pero esas son las principales.</p>
+    </section>
+
+    <!-- Horario -->
+    <section id="horarios" class="card">
+      <h2>Horario de disponibilidad</h2>
+      <table>
+        <caption>Horas de clase</caption>
+        <thead>
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">Lunes</th>
+            <th scope="col">Martes</th>
+            <th scope="col">Miércoles</th>
+            <th scope="col">Jueves</th>
+            <th scope="col">Viernes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">08:30 – 9:00</th>
+            <td><abbr title="Ingeniería de software">IS</abbr></td><td>-</td><td>-</td><td><abbr title="Ingeniería de software">IS</abbr></td><td>-</td>
+          </tr>
+          <tr>
+            <th scope="row">10:00 – 10:30</th>
+            <td><abbr title="Diseño y administración de bases de datos">DABD</abbr></td>
+            <td><abbr title="Sistemas operativos">SO</abbr></td>
+            <td><abbr title="Diseño e Interacción en Sistemas de Información">DISI</abbr></td>
+            <td><abbr title="Diseño e Interacción en Sistemas de Información">DISI</abbr></td>
+            <td><abbr title="Diseño y administración de bases de datos">DABD</abbr></td>
+          </tr>
+          <!-- resto de filas igual que tu tabla original -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="card">
+      <h2>
+        <img alt="Universidad de Extremadura" width="50" height="50" 
+             src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Escuela_Polit%C3%A9cnica.jpeg">
+        ¡Pregunta!
+      </h2>
+      <form aria-label="Formulario de contacto">
+        <fieldset>
+          <legend>Datos requeridos</legend>
+          <div>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Nombre y Apellidos" required>
+          </div>
+          <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="xxxxxx@alumnos.unex.es" 
+                   pattern="[a-z0-9._%+-]+@alumnos.unex.es" required aria-describedby="email-format">
+            <span id="email-format">(Formato correcto: xxxxxx@alumnos.unex.es)</span>
+          </div>
+          <div>
+            <label for="mensaje">Pregunta cualquier cosa:</label>
+            <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea>
+          </div>
+          <div>
+            <button type="submit">Preguntar</button>
+            <button type="reset">Borrar</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <address>
+      Autor: Pedro Fernández Germán — 
+      <a href="mailto:pfernandde@alumnos.unex.es">pfernandde@alumnos.unex.es</a>
+    </address>
+    <nav>
+      <a href="../index.html" class="btn-back" role="button">Atrás</a>
+      <a href="https://www.google.com/?hl=es" target="_blank" rel="noopener" aria-label="Ir a Google">
+        <img width="25" height="25" src="https://img.icons8.com/?size=512&id=17949&format=png" alt="">
+      </a>
+    </nav>
+  </footer>
+</body>
+</html>

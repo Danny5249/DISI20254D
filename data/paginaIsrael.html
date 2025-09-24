@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Israel Trejo Gómez</title>
+  <link rel="stylesheet" href="../css/Style.css">
+</head>
+<body>
+  <!-- Skip links -->
+  <nav class="skip-links" aria-label="Enlaces de salto">
+    <a href="#main">Saltar al contenido principal</a>
+    <a href="#footer">Saltar al pie de página</a>
+  </nav>
+
+  <!-- Navbar fija -->
+  <header class="navbar">
+    <h1>Israel Trejo Gómez</h1>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="#estudios">Estudios</a></li>
+        <li><a href="#aficiones">Aficiones</a></li>
+        <li><a href="#horario">Horario</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Información personal -->
+    <section class="card">
+      <h2>Información personal</h2>
+      <img class="perfil" src="https://campusvirtual.unex.es/zonauex/avuex/pluginfile.php/1832406/user/icon/moove/f1?rev=26393504" 
+           alt="Fotografía de Israel Trejo Gómez" width="200" height="200">
+      <p>Cursando la carrera de Ingeniería Informática de Computadores</p>
+	  <img alt="Universidad de Extremadura" width="50" height="70" src="https://imgs.search.brave.com/_bX8mQPdo-j2lB0awXNhmqwkN2giz8NalYuC9pqA_RE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy9m/L2YxL0xvZ290aXBv/X29maWNpYWxfZGVf/bGFfVUV4LmpwZw">
+
+    </section>
+
+    <!-- Estudios -->
+    <section id="estudios" class="card">
+      <h2>Estudios</h2>
+      <p>Cursando la carrera de Ingeniería Informática de Computadores en la 
+        <a href="https://www.unex.es" target="_blank" rel="noopener">Universidad de Extremadura</a>
+      </p>
+    </section>
+	
+
+    <!-- Aficiones -->
+    <section id="aficiones" class="card">
+      <h2>Aficiones</h2>
+      <ul>
+        <li>Fútbol</li>
+        <li>Música</li>
+        <li>Videojuegos</li>
+      </ul>
+    </section>
+
+    <!-- Horario -->
+    <section id="horario" class="card">
+      <h2>Horario</h2>
+      <table>
+        <caption>Horario semanal</caption>
+        <thead>
+          <tr>
+            <th scope="col">Lunes</th>
+            <th scope="col">Martes</th>
+            <th scope="col">Miércoles</th>
+            <th scope="col">Jueves</th>
+            <th scope="col">Viernes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>--</td><td>--</td><td>--</td><td>--</td><td>--</td>
+          </tr>
+          <tr>
+            <td>--</td><td>--</td>
+            <td><abbr title="Diseño e Interacción en Sistemas de Información">DISI</abbr></td>
+            <td><abbr title="Diseño e Interacción en Sistemas de Información">DISI</abbr></td>
+            <td>--</td>
+          </tr>
+          <tr>
+            <td>--</td><td>--</td><td>--</td><td>--</td><td>--</td>
+          </tr>
+          <tr>
+            <td>--</td><td>--</td><td>--</td>
+            <td><abbr title="Diseño e Interacción en Sistemas de Información">DISI</abbr></td>
+            <td>--</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="card">
+      <h2>
+        <img alt="Universidad de Extremadura" width="50" height="50" 
+             src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Escuela_Polit%C3%A9cnica.jpeg">
+        ¡Pregunta!
+      </h2>
+      <form aria-label="Formulario de contacto">
+        <fieldset>
+          <legend>Datos requeridos</legend>
+          <div>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Nombre y Apellidos" required>
+          </div>
+          <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="xxxxxx@alumnos.unex.es" 
+                   pattern="[a-z0-9._%+-]+@alumnos.unex.es" required aria-describedby="email-format">
+            <span id="email-format">(Formato correcto: xxxxxx@alumnos.unex.es)</span>
+          </div>
+          <div>
+            <label for="mensaje">Pregunta cualquier cosa:</label>
+            <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea>
+          </div>
+          <div>
+            <button type="submit">Preguntar</button>
+            <button type="reset">Borrar</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <address>
+      Autor: Israel Trejo Gómez — 
+      <a href="mailto:itrejogo@unex.es">itrejogo@unex.es</a>
+    </address>
+    <nav>
+      <a href="../index.html" class="btn-back" role="button">Atrás</a>
+      <a href="https://www.google.com/?hl=es" target="_blank" rel="noopener" aria-label="Ir a Google">
+        <img width="25" height="25" src="https://img.icons8.com/?size=512&id=17949&format=png" alt="">
+      </a>
+    </nav>
+  </footer>
+</body>
+</html>
+
+ 
